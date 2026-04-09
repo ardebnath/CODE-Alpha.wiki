@@ -1,150 +1,95 @@
-# Welcome to the CODE-Alpha wiki!
+# # Bluear_cod Invention Disclosure
+## #cridts#
+## Critor ;Bluaar(alixe)
+##                            COPRIGTHGT BY ; BLUAAR@ALAXE
+##                         CONTACK EMILE : aritrad947@gmail.com
+##                                 number ; 8282944062
 
-`CODE-Alpha` is the home of **Alpha**, a human-readable programming language and its full tool ecosystem built under `Bluear_cod`.
+## Invention Name
 
-This wiki is the quick place to understand:
-- what Alpha is
-- how to run it
-- how to learn it
-- what products are included in the project
-- where to find the main books, guides, and tools
+# Alpha
 
-## What Is Alpha?
+## Company / Intended Owner
 
-Alpha is an interpreted programming language designed to be:
-- easy for humans to read
-- structured enough for real software work
-- friendly for beginners
-- expandable for advanced projects
+# Bluear_cod
 
-Alpha includes readable syntax for:
-- output
-- variables
-- conditions
-- loops
-- functions
-- classes and objects
-- packages
-- database helpers
-- file helpers
-- error handling
+## Inventor Information
 
-## Main Project Parts
+# Primary inventor:
+# - Name: Aritra debnath
+# - Address: habre,wast bengal,india
+# - Email: aritrad947@gmail.com
 
-The `CODE-Alpha` project includes:
-- the Alpha interpreter
-- Alpha Studio browser editor
-- Alpha Learn beginner platform
-- Alpha Kids learning studio
-- Alpha Website Logic Engine
-- Alpha desktop software
-- Alpha mobile APK project
-- books, update logs, and protection/licensing documents
+Additional inventors:
+- Name: nun
+- Contribution: nun
+## Earliest Creation Date
+1/4/2026
+____________________
 
-## Quick Start
+## Earliest Public Disclosure Date
+10/4/2026
+____________________
 
-Run the main Alpha Studio:
+Examples of disclosure:
+- Git repository publication
+- website publication
+- demo video
+- customer demo
+- social media post
+- private sharing without NDA
 
-```powershell
-python "Maine File/maine.py"
-```
+## Problem Solved
 
-Run Alpha Learn:
+Describe what Alpha solves:
+Alpha solves the gap between “easy for humans to read” and “powerful enough to build real programs.”
 
-```powershell
-python "Alpha learner/learn_server.py"
-```
+Alpha solves these problems:
 
-Run Alpha Kids:
+1.Hard-to-read code: Alpha uses simple words like note, set, repeat, and function.
+2.Beginner confusion: it is easier to learn than low-level syntax-heavy languages.
+3.Slow idea testing: Alpha is interpreted, so you write and run immediately.
+4.Mixing human readability with real power: it still supports loops, functions, files, database, packages, and graphics.
+5.Weak small-project tools: Alpha has built-in SQLite storage, package support, and a browser studio.
+6.Device access: you can write code from PC and mobile through Alpha Studio.
+7.Safe extension: you can add more keywords, modules, bridges, and packages without changing the whole language
 
-```powershell
-python "kids frendly alpha/kids_server.py"
-```
+## Possible Novel Features
 
-Run Alpha Website Logic Engine:
+Check all that apply:
+- [x] human-readable interpreted syntax
+- [x] controlled keyword-to-runtime translation
+- [x] safe runtime helper environment
+- [x] read-only SQL bridge
+- [x] package system
+- [x] extension bridge system
+- [x] file-safe workspace execution
+- [x] mobile + desktop shared studio execution
+- [x] turtle / graphical extension model
+- [ ] other: ____________________
 
-```powershell
-python "Alpha Website Logic Engine/engine_server.py"
-```
+## Prior Art / Similar Systems Known
 
-Run desktop software:
+List known similar systems:
 
-```powershell
-python "alpha_language_sistem_softower/alpha_desktop_software.py"
-```
+_____________nun_____________________________________
 
-## Important Project Files
+## Why This May Be Different
 
-Start with these files:
-- `Maine File/alpha.py`
-- `Maine File/maine.py`
-- `Maine File/index.html`
-- `Maine File/studio.js`
-- `Maine File/style.css`
-- `Rouls File/rulls.py`
-- `Alpha Language Book.md`
+_it is eazy to human read and write, and goot to computer understand__
 
-## Learning And Documentation
+## Attached Materials
 
-Useful guides in this project:
-- `Alpha Language Book.md`
-- `Alpha cod books/Run Alpha On Another PC Guide.md`
-- `Alpha cod books/Commercial Use, Credit, and Source Protection Policy.md`
-- `Alpha cod books/Alpha Source, Open Source, and Protection Guide.md`
-- `Alpha cod books/update hear.md`
+- [x] architecture notes
+- [x] code examples
+- [x] UI screenshots
+- [x] translated-code examples
+- [x] database design
+- [x] package registry details
+- [x] run history examples
 
-## Products Inside CODE-Alpha
+## Signature
 
-### Alpha Studio
+Inventor signature: __________aritradebnath__________
 
-The main browser studio for writing and running Alpha code.
-
-### Alpha Learn
-
-A lesson-based platform for beginners learning Alpha step by step.
-
-### Alpha Kids
-
-A simpler and more playful coding space for young learners.
-
-### Alpha Website Logic Engine
-
-A product for using Alpha behind websites, forms, and admin tools.
-
-### Alpha Desktop Software
-
-A local desktop application version of Alpha tools.
-
-### Alpha Mobile Coder Studio APK
-
-An Android project for packaging a mobile Alpha Studio app.
-
-## License And Usage
-
-The current repository wording describes Alpha as:
-- proprietary / brand property of `Bluear_cod`
-- source-available for learning and evaluation
-
-Business, large-project, or core-code reuse should follow the project policy and written permission process.
-
-Read:
-- `LICENSE`
-- `SECURITY.md`
-- `Alpha cod books/Commercial Use, Credit, and Source Protection Policy.md`
-
-## Best Next Pages For The Wiki
-
-After this welcome page, good wiki pages would be:
-- `How to Install CODE-Alpha`
-- `How to Write Alpha Code`
-- `Alpha Syntax Guide`
-- `Alpha Studio Guide`
-- `Alpha Learn Guide`
-- `Alpha Products Overview`
-- `Commercial Use and Licensing`
-
-## Project Brand
-
-Project owner / brand:
-
-`Bluear_cod`
+Date: _1/4/2026_
